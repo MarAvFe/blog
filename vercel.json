@@ -40,8 +40,13 @@
       "permanent": true
     },
     {
-      "source": "/tools/quit/:path*",
-      "destination": "/tools/skimmer/:path*",
+      "source": "/tools/quit/",
+      "destination": "/tools/skimmer/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/quit/(.*)",
+      "destination": "/tools/skimmer/$1",
       "permanent": true
     }
   ]
