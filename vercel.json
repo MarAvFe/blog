@@ -32,5 +32,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/tools/quit",
+      "destination": "/tools/skimmer/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/quit/:path*",
+      "destination": "/tools/skimmer/:path*",
+      "permanent": true
+    }
   ]
 }

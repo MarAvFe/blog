@@ -45,7 +45,7 @@ No environment variables required for basic operation.
 - [ ] Blog: HTTPS certs behavior
 - [ ] Blog: Ethical hacking: weaker chain link
 - [ ] Blog: Password rule of 3, 2, 1
-- [ ] Add post on image deletion idea ("quit" project, mobile app)
+- [ ] Add post on image deletion idea ("skimmer" project, formerly "quit"; mobile app)
 - [ ] Edit home page with personal ideas and values
 
 ## References to Research
